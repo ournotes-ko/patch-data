@@ -1,6 +1,65 @@
 {
  "announcements": [
   {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gacha_00026_490f63769ce1924636f90dd58358f3338b5ad7d442158436e0d65c15a0e736a4.png",
+   "category": "GACHA",
+   "endAt": "1796795940",
+   "id": "117",
+   "lastUpdatedAt": "1796795940",
+   "pickupBannerUrl": "https://static.bang-dream-on.jp/operation/info_l_banner_gacha_00026_e75671ad8a7a61b21cd0953e85c5d21f895b4b2e81fc0d96613cff830157fd5f.png",
+   "pickupEndAt": "1796795940",
+   "pickupStartAt": "1795932000",
+   "startAt": "1795932000",
+   "stylesheetId": "1",
+   "title": "「誰が為のサクリファイスガチャ」開催！"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_event_00007_c51d9c29bfd1d95c6af28871030b80a528d56b9ef819afbbf05805155f4d1d3c.png",
+   "category": "EVENT",
+   "endAt": "1797055140",
+   "id": "118",
+   "lastUpdatedAt": "1796709540",
+   "pickupBannerUrl": "https://static.bang-dream-on.jp/operation/info_l_banner_event_00007_039c963fbf08155f6626b9628407ec736009177bd8eb1633bfe380dea38346dc.png",
+   "pickupEndAt": "1796709540",
+   "pickupStartAt": "1795932000",
+   "startAt": "1795932000",
+   "stylesheetId": "1",
+   "title": "イベント「光、ゆびのすきまから。」開催！"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_home_banner_00041_03d39ce7dc9daf7d5028294741badfe82ab2144134fea929728bd4f232789ffb.png",
+   "category": "CAMPAIGN",
+   "endAt": "1796569140",
+   "id": "114",
+   "lastUpdatedAt": "1795932180",
+   "startAt": "1795777200",
+   "stylesheetId": "1",
+   "title": "「ブラックフライデー」パック販売！"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gekisou_00002_196dab9eb80cdd4222c6e57ed075ab439c327f6bdc419286e79918adc3b60a5f.png",
+   "category": "EVENT",
+   "endAt": "1798523940",
+   "id": "119",
+   "lastUpdatedAt": "1798437540",
+   "pickupBannerUrl": "https://static.bang-dream-on.jp/operation/info_l_banner_gekisou_00002_596cb70274fe4410be6de28834dd15714b3411444edb231be50e46a7ecb4c711.png",
+   "pickupEndAt": "1798437540",
+   "pickupStartAt": "1795932000",
+   "startAt": "1795932000",
+   "stylesheetId": "1",
+   "title": "「撃奏アリーナ Season 2」開催！"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/banner_seasonpass_00013_52b3c4fdc9b3da9129214b71edbb32729ba7a8cabb36744cd7dad54dc7e664c0.png",
+   "category": "CAMPAIGN",
+   "endAt": "1798437540",
+   "id": "120",
+   "lastUpdatedAt": "1795784280",
+   "startAt": "1795932000",
+   "stylesheetId": "1",
+   "title": "「シーズンミッションパス Season 2」開催！"
+  },
+  {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_maintenance_53e2dc261318f84a367756c93828f4fd6c0fcc166a476cf44b4e6dbf76fa79ea.png",
    "category": "MAINTENANCE",
    "endAt": "1796396340",
@@ -9,35 +68,6 @@
    "startAt": "1795777200",
    "stylesheetId": "1",
    "title": "【追記 11/28】メンテナンス終了及びメンテナンス延長に伴う各種対応のご案内"
-  },
-  {
-   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gacha_00026_490f63769ce1924636f90dd58358f3338b5ad7d442158436e0d65c15a0e736a4.png",
-   "category": "GACHA",
-   "endAt": "1795931940",
-   "id": "115",
-   "lastUpdatedAt": "-62135596800",
-   "startAt": "1795777200",
-   "stylesheetId": "1",
-   "title": "「誰が為のサクリファイスガチャ」開催予告！"
-  },
-  {
-   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_event_00007_c51d9c29bfd1d95c6af28871030b80a528d56b9ef819afbbf05805155f4d1d3c.png",
-   "category": "EVENT",
-   "endAt": "1795931940",
-   "id": "116",
-   "lastUpdatedAt": "-62135596800",
-   "startAt": "1795777200",
-   "stylesheetId": "1",
-   "title": "イベント「光、ゆびのすきまから。」開催予告！"
-  },
-  {
-   "category": "CAMPAIGN",
-   "endAt": "1796569140",
-   "id": "114",
-   "lastUpdatedAt": "-62135596800",
-   "startAt": "1795777200",
-   "stylesheetId": "1",
-   "title": "「ブラックフライデー」パック販売予告！"
   },
   {
    "category": "CAMPAIGN",
@@ -84,24 +114,6 @@
    "startAt": "1790686800",
    "stylesheetId": "1",
    "title": "【追記 11/27】現在確認している不具合"
-  },
-  {
-   "category": "EVENT",
-   "endAt": "1795931940",
-   "id": "108",
-   "lastUpdatedAt": "1795878300",
-   "startAt": "1795672800",
-   "stylesheetId": "1",
-   "title": "「撃奏アリーナ Season 2」開催予告！"
-  },
-  {
-   "category": "CAMPAIGN",
-   "endAt": "1795931940",
-   "id": "107",
-   "lastUpdatedAt": "1795764600",
-   "startAt": "1795672800",
-   "stylesheetId": "1",
-   "title": "「シーズンミッションパス Season 2」開催予告！"
   },
   {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gacha_00024_4e0b56bc02379e0645b7e96dd39baad2c840a591680566c66c4c9964071013ff.png",

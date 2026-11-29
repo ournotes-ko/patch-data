@@ -1,22 +1,40 @@
 {
  "announcements": [
   {
-   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261126_180056_6b07f54838333_8528f0bad23525979af0b9ffa60f7c4b89a1a376c61f3b752ee7f5c67a2989f6.png",
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261127_190602_6b09560adfd40_6e9b4080908f8af568e9927bf5df2c412b30c6f02289e84c0fbd87d25947273c.png",
    "category": "EVENT",
-   "endAt": "1795931999",
-   "id": "100083",
-   "lastUpdatedAt": "1795842265",
-   "startAt": "1795777200",
-   "title": "이벤트 「빛, 손가락 사이로」 개최 예고!"
+   "endAt": "1796828399",
+   "id": "100086",
+   "lastUpdatedAt": "1795842276",
+   "pickupBannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261127_190602_6b09560a5da6f_d8365da65e8aef38e353dcd835775f86a14dbc4ec85c9348144f47ace09a9e9c.png",
+   "pickupEndAt": "1796828399",
+   "pickupStartAt": "1795932000",
+   "startAt": "1795932000",
+   "title": "「격주 아레나 Season 2」 개최!"
   },
   {
-   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261126_162137_6b07de015a083_47ebe799e4a768c3b30980378f12e171f4e9ddfe7373b9e2bdab1e5f3d5f8258.png",
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261127_181507_6b094a1b4bad3_135ecf92eb77627e4555290314b339eeffe4908ecb90c457563e83c01e41894d.png",
    "category": "GACHA",
-   "endAt": "1795931999",
-   "id": "100082",
-   "lastUpdatedAt": "1795842262",
-   "startAt": "1795777200",
-   "title": "「누군가를 위한 희생 뽑기」 개최 예고!"
+   "endAt": "1796795999",
+   "id": "100085",
+   "lastUpdatedAt": "1795842272",
+   "pickupBannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261127_181507_6b094a1bc58e6_285f83519887a2ecf31cb45ae7efce206f20b0811b6f07b9c7a2a39d3d501ba5.png",
+   "pickupEndAt": "1796795999",
+   "pickupStartAt": "1795932000",
+   "startAt": "1795932000",
+   "title": "「누군가를 위한 희생 뽑기」 진행!"
+  },
+  {
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261127_181442_6b094a023a768_2e538a37898fe9253c4c6dd18dca6409c107ee312be22652e4592fa18d9d3ca4.png",
+   "category": "EVENT",
+   "endAt": "1796795999",
+   "id": "100084",
+   "lastUpdatedAt": "1795842269",
+   "pickupBannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261127_181442_6b094a02f1680_0538b72fbd98f822f862f2f019a4d22c842e5e9ae44896ced89c4376fe855dd2.png",
+   "pickupEndAt": "1796795999",
+   "pickupStartAt": "1795932000",
+   "startAt": "1795932000",
+   "title": "「빛, 손가락 사이로」 이벤트 오픈!"
   },
   {
    "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261126_154949_6b07d68dcfbda_1e199deff1dec2e1b2812b730c495e11cd1043355ee19759a8f55c578d48088d.png",
@@ -29,14 +47,6 @@
    "pickupStartAt": "1795777201",
    "startAt": "1795777201",
    "title": "「블랙 프라이데이」 패키지 판매 예고!"
-  },
-  {
-   "category": "UPDATE",
-   "endAt": "1795931999",
-   "id": "100075",
-   "lastUpdatedAt": "1795768734",
-   "startAt": "1795672800",
-   "title": "「격주 아레나 Season 2」 및 「시즌 미션 패스 Season 2」 개최 예고!"
   },
   {
    "category": "OTHER",
@@ -57,18 +67,6 @@
    "pickupStartAt": "1794981600",
    "startAt": "1794981600",
    "title": "챌린지 라이브 이벤트 「너는 마루 군」 개최!"
-  },
-  {
-   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261117_171914_6afc0e0207f6c_51a8ef74f3973c855b8271f3a86a42b53c7d7a5abeeeef91b7b6a802f4aa27d8.png",
-   "category": "GACHA",
-   "endAt": "1795931999",
-   "id": "100065",
-   "lastUpdatedAt": "1794908027",
-   "pickupBannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261117_171919_6afc0e07f0e44_fdf36877c2d6a4feb6923c931adee28fe2d60be3fb15b9b5df03e8fe7230f1f8.png",
-   "pickupEndAt": "1795931999",
-   "pickupStartAt": "1794981600",
-   "startAt": "1794981600",
-   "title": "「착한 아이들을 위한 새로운 시대의 트레이닝 뽑기」 개최!"
   },
   {
    "category": "OTHER",
