@@ -1,6 +1,15 @@
 {
  "announcements": [
   {
+   "category": "OTHER",
+   "endAt": "1798729140",
+   "id": "122",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1796123700",
+   "stylesheetId": "1",
+   "title": "【重要】不正行為に対する措置について"
+  },
+  {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gacha_00026_490f63769ce1924636f90dd58358f3338b5ad7d442158436e0d65c15a0e736a4.png",
    "category": "GACHA",
    "endAt": "1796795940",
