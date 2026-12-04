@@ -1,6 +1,15 @@
 {
  "announcements": [
   {
+   "category": "CAMPAIGN",
+   "endAt": "1797087540",
+   "id": "123",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1796371200",
+   "stylesheetId": "1",
+   "title": "『一家Dumb Rock! 1st GIG「ピース＆グルーヴ」』シリアルコード特典のご案内"
+  },
+  {
    "category": "OTHER",
    "endAt": "1798729140",
    "id": "122",
