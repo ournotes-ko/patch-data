@@ -87,16 +87,6 @@
    "title": "「シーズンミッションパス Season 2」開催！"
   },
   {
-   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_maintenance_53e2dc261318f84a367756c93828f4fd6c0fcc166a476cf44b4e6dbf76fa79ea.png",
-   "category": "MAINTENANCE",
-   "endAt": "1796396340",
-   "id": "110",
-   "lastUpdatedAt": "1795854660",
-   "startAt": "1795777200",
-   "stylesheetId": "1",
-   "title": "【追記 11/28】メンテナンス終了及びメンテナンス延長に伴う各種対応のご案内"
-  },
-  {
    "category": "CAMPAIGN",
    "endAt": "1796482740",
    "id": "112",
@@ -104,34 +94,6 @@
    "startAt": "1795777200",
    "stylesheetId": "1",
    "title": "オリジナル楽曲「回層浮」追加！"
-  },
-  {
-   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_update_a3f0de1c467f571860ee9e3b78ee7f9f018bc966fee666591ccd016c8b91eb59.png",
-   "category": "UPDATE",
-   "endAt": "1796396340",
-   "id": "111",
-   "lastUpdatedAt": "1795834800",
-   "startAt": "1795777200",
-   "stylesheetId": "1",
-   "title": "「Ver.1.2.0」アップデートのご案内"
-  },
-  {
-   "category": "BUG",
-   "endAt": "1796396340",
-   "id": "113",
-   "lastUpdatedAt": "1795783380",
-   "startAt": "1795662000",
-   "stylesheetId": "1",
-   "title": "【追記 11/27】Ver.1.1.0アップデートに伴う不具合対応とお詫びについて"
-  },
-  {
-   "category": "BUG",
-   "endAt": "1796396340",
-   "id": "105",
-   "lastUpdatedAt": "1795783320",
-   "startAt": "1794927600",
-   "stylesheetId": "1",
-   "title": "【追記 11/27】「ショップ」機能メンテナンス実施のご案内"
   },
   {
    "category": "BUG",
