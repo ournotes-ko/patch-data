@@ -1,6 +1,54 @@
 {
  "announcements": [
   {
+   "category": "OTHER",
+   "endAt": "1798523940",
+   "id": "124",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1796720400",
+   "stylesheetId": "1",
+   "title": "機能「ガチャ」改修について"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gacha_00030_8529a9add370cfed0900b6ea8f5dd97ed214dd9d0a08fb7f5a031f8d99cdeb58.png",
+   "category": "GACHA",
+   "endAt": "1796795940",
+   "id": "125",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1796720400",
+   "stylesheetId": "1",
+   "title": "「ルミエール・ド・ノエルガチャ」開催予告！"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_event_00008_277a62ea72c2a7a9f80d1dc99d1b9ce7525dd39bd33ef7b76efc991211eceb25.png",
+   "category": "EVENT",
+   "endAt": "1796795940",
+   "id": "126",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1796720400",
+   "stylesheetId": "1",
+   "title": "【追記 12/08】イベント「聖なる灯の下、迷い子たちは」開催予告！"
+  },
+  {
+   "category": "CAMPAIGN",
+   "endAt": "1798484340",
+   "id": "130",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1796720400",
+   "stylesheetId": "1",
+   "title": "「期間限定SSR確定ガチャチケット」付きなどのお得なクリスマスパック販売予告！"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_maintenance_53e2dc261318f84a367756c93828f4fd6c0fcc166a476cf44b4e6dbf76fa79ea.png",
+   "category": "MAINTENANCE",
+   "endAt": "1796795940",
+   "id": "127",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1796720400",
+   "stylesheetId": "1",
+   "title": "「Ver.1.3.0」アップデートに伴うメンテナンス実施のご案内"
+  },
+  {
    "category": "CAMPAIGN",
    "endAt": "1797087540",
    "id": "123",
