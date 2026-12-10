@@ -1,6 +1,18 @@
 {
  "announcements": [
   {
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261210_123734_6b1a1e7e650a8_ef6cd6f51dbbaafd7cfaa610ff6ac62ee787d913bc5502ffe71334009e434553.png",
+   "category": "CAMPAIGN",
+   "endAt": "1797087540",
+   "id": "100096",
+   "lastUpdatedAt": "1796874063",
+   "pickupBannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261210_123733_6b1a1e7dd8faa_6d7547b492aaba9d85dbe172e0b09933b37d2d4744dec86a7c5f6a21be1bffb6.png",
+   "pickupEndAt": "1797087540",
+   "pickupStartAt": "1796828400",
+   "startAt": "1796828400",
+   "title": "Happy Birthday, 나기!"
+  },
+  {
    "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261209_140731_6b18e2132dac4_31f1637db9e1be3b592ec73813210936d50e639f535c8fc8cf89348608286545.png",
    "category": "EVENT",
    "endAt": "1797659940",
