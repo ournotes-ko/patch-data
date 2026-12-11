@@ -1,6 +1,15 @@
 {
  "announcements": [
   {
+   "category": "CAMPAIGN",
+   "endAt": "1798210740",
+   "id": "136",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1796893200",
+   "stylesheetId": "1",
+   "title": "全世界SNS Xmasプレゼントキャンペーン達成！"
+  },
+  {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_home_banner_00045_d419d98c94c39f3110493f0e1ec503dd63f1115bb7e1851fd261cf38d9343c0f.png",
    "category": "CAMPAIGN",
    "endAt": "1797087540",
@@ -104,15 +113,6 @@
    "startAt": "1796123700",
    "stylesheetId": "1",
    "title": "【重要】不正行為に対する措置について"
-  },
-  {
-   "category": "CAMPAIGN",
-   "endAt": "1796914740",
-   "id": "121",
-   "lastUpdatedAt": "1795785840",
-   "startAt": "1796277600",
-   "stylesheetId": "1",
-   "title": "カバー楽曲「ドラマツルギー」追加予告！"
   },
   {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_event_00007_c51d9c29bfd1d95c6af28871030b80a528d56b9ef819afbbf05805155f4d1d3c.png",
