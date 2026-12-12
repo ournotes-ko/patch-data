@@ -1,6 +1,16 @@
 {
  "announcements": [
   {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/banner_seasonpass_00014_656a8655809fb7140a2f9607ebc916a912088589c68edae542b11dd72d3c3d7a.png",
+   "category": "CAMPAIGN",
+   "endAt": "1797681540",
+   "id": "134",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1797044400",
+   "stylesheetId": "1",
+   "title": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」開催記念 ミッションパス開催！"
+  },
+  {
    "category": "CAMPAIGN",
    "endAt": "1798210740",
    "id": "136",
@@ -113,19 +123,6 @@
    "startAt": "1796123700",
    "stylesheetId": "1",
    "title": "【重要】不正行為に対する措置について"
-  },
-  {
-   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_event_00007_c51d9c29bfd1d95c6af28871030b80a528d56b9ef819afbbf05805155f4d1d3c.png",
-   "category": "EVENT",
-   "endAt": "1797055140",
-   "id": "118",
-   "lastUpdatedAt": "1796709540",
-   "pickupBannerUrl": "https://static.bang-dream-on.jp/operation/info_l_banner_event_00007_039c963fbf08155f6626b9628407ec736009177bd8eb1633bfe380dea38346dc.png",
-   "pickupEndAt": "1796709540",
-   "pickupStartAt": "1795932000",
-   "startAt": "1795932000",
-   "stylesheetId": "1",
-   "title": "イベント「光、ゆびのすきまから。」開催！"
   },
   {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gekisou_00002_196dab9eb80cdd4222c6e57ed075ab439c327f6bdc419286e79918adc3b60a5f.png",

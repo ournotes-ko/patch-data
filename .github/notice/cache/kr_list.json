@@ -1,6 +1,15 @@
 {
  "announcements": [
   {
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261210_155048_6b1a4bc807249_4601bd79771472559d90142bf919d556aa4e8eb959211c7c5f0f6f91f11f6617.png",
+   "category": "EVENT",
+   "endAt": "1797681599",
+   "id": "100097",
+   "lastUpdatedAt": "1796885589",
+   "startAt": "1797044400",
+   "title": "일가 Dumb Rock! 1st GIG 「ピース＆グルーヴ」 개최 기념 캠페인 진행!"
+  },
+  {
    "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261208_180918_6b17c93ecaadb_eb9096b9d77806942a1f4358d7a1efa496a9f41f1274536a7f5dae36b85dc626.png",
    "category": "CAMPAIGN",
    "endAt": "1797573599",
