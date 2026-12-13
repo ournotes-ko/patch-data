@@ -20,19 +20,6 @@
    "title": "全世界SNS Xmasプレゼントキャンペーン達成！"
   },
   {
-   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_home_banner_00045_d419d98c94c39f3110493f0e1ec503dd63f1115bb7e1851fd261cf38d9343c0f.png",
-   "category": "CAMPAIGN",
-   "endAt": "1797087540",
-   "id": "133",
-   "lastUpdatedAt": "1797087540",
-   "pickupBannerUrl": "https://static.bang-dream-on.jp/operation/info_l_banner_birthday26-27_00005_5f448dd85c9e604829d004a276c68d07bc3a1a96425d53235f5e00ddb5309860.png",
-   "pickupEndAt": "1797087540",
-   "pickupStartAt": "1796828400",
-   "startAt": "1796828400",
-   "stylesheetId": "1",
-   "title": "12/10は凪の誕生日！"
-  },
-  {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gacha_00030_8529a9add370cfed0900b6ea8f5dd97ed214dd9d0a08fb7f5a031f8d99cdeb58.png",
    "category": "GACHA",
    "endAt": "1797659940",
@@ -105,15 +92,6 @@
    "startAt": "1796720400",
    "stylesheetId": "1",
    "title": "機能「ガチャ」改修について"
-  },
-  {
-   "category": "CAMPAIGN",
-   "endAt": "1797087540",
-   "id": "123",
-   "lastUpdatedAt": "-62135596800",
-   "startAt": "1796371200",
-   "stylesheetId": "1",
-   "title": "『一家Dumb Rock! 1st GIG「ピース＆グルーヴ」』シリアルコード特典のご案内"
   },
   {
    "category": "OTHER",
