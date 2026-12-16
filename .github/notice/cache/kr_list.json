@@ -1,6 +1,18 @@
 {
  "announcements": [
   {
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261209_131642_6b18d62a9f683_6a4d8381cabb2046406ffc801e56d76506d80e7ff4ce397cfe8903c4715678bd.png",
+   "category": "OTHER",
+   "endAt": "1798037999",
+   "id": "100093",
+   "lastUpdatedAt": "1797395059",
+   "pickupBannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261209_131636_6b18d6241321a_f4e07cf9e99a7c8f05dda918d3da69f4d8ba8b4b99cf118a5995945f835a691d.png",
+   "pickupEndAt": "1798037999",
+   "pickupStartAt": "1796788800",
+   "startAt": "1796788800",
+   "title": "「뱅드림! 아워 노트」 채팅방 이용 체험 설문조사"
+  },
+  {
    "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261210_155048_6b1a4bc807249_4601bd79771472559d90142bf919d556aa4e8eb959211c7c5f0f6f91f11f6617.png",
    "category": "EVENT",
    "endAt": "1797681599",
@@ -41,18 +53,6 @@
    "pickupStartAt": "1796792400",
    "startAt": "1796792400",
    "title": "「Lumière de Noël 뽑기」 진행!"
-  },
-  {
-   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261209_131642_6b18d62a9f683_6a4d8381cabb2046406ffc801e56d76506d80e7ff4ce397cfe8903c4715678bd.png",
-   "category": "OTHER",
-   "endAt": "1798037999",
-   "id": "100093",
-   "lastUpdatedAt": "1796790237",
-   "pickupBannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261209_131636_6b18d6241321a_f4e07cf9e99a7c8f05dda918d3da69f4d8ba8b4b99cf118a5995945f835a691d.png",
-   "pickupEndAt": "1798037999",
-   "pickupStartAt": "1796788800",
-   "startAt": "1796788800",
-   "title": "「뱅드림! 아워 노트」 채팅방 이용 체험 설문조사"
   }
  ],
  "externalContents": [
