@@ -1,6 +1,24 @@
 {
  "announcements": [
   {
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261218_165553_6b24e709d9994_cc117eb70a83d3a73571cd65d2fe9f5374fdfde1e48b2892a973d9701c2c19d1.png",
+   "category": "EVENT",
+   "endAt": "1797659940",
+   "id": "100099",
+   "lastUpdatedAt": "1797580838",
+   "startAt": "1797584400",
+   "title": "이벤트 「Hangry 야심 Session!!」 진행 예고!"
+  },
+  {
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261218_163504_6b24e228430bb_450ed2a2bd364f9c6c83db10cabd9f589fad8e1f69d37f1fbe790e3e4fd15108.png",
+   "category": "GACHA",
+   "endAt": "1797659940",
+   "id": "100098",
+   "lastUpdatedAt": "1797580836",
+   "startAt": "1797584400",
+   "title": "「한계를 돌파하는 AMBITIOUS ROCK 뽑기」 진행 예고!"
+  },
+  {
    "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261209_131642_6b18d62a9f683_6a4d8381cabb2046406ffc801e56d76506d80e7ff4ce397cfe8903c4715678bd.png",
    "category": "OTHER",
    "endAt": "1798037999",
@@ -20,15 +38,6 @@
    "lastUpdatedAt": "1796885589",
    "startAt": "1797044400",
    "title": "일가 Dumb Rock! 1st GIG 「ピース＆グルーヴ」 개최 기념 캠페인 진행!"
-  },
-  {
-   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261208_180918_6b17c93ecaadb_eb9096b9d77806942a1f4358d7a1efa496a9f41f1274536a7f5dae36b85dc626.png",
-   "category": "CAMPAIGN",
-   "endAt": "1797573599",
-   "id": "100092",
-   "lastUpdatedAt": "1796885849",
-   "startAt": "1796720400",
-   "title": "크리스마스 특별 패키지 출시!"
   },
   {
    "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261209_140731_6b18e2132dac4_31f1637db9e1be3b592ec73813210936d50e639f535c8fc8cf89348608286545.png",
