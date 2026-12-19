@@ -1,22 +1,28 @@
 {
  "announcements": [
   {
-   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261218_165553_6b24e709d9994_cc117eb70a83d3a73571cd65d2fe9f5374fdfde1e48b2892a973d9701c2c19d1.png",
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261218_174308_6b24f21c97e37_47d42bf3fe50542fe159d35d0f517afc75cd800e41e9dd55be8a4bc7e7f7256e.png",
    "category": "EVENT",
-   "endAt": "1797659940",
-   "id": "100099",
-   "lastUpdatedAt": "1797580838",
-   "startAt": "1797584400",
-   "title": "이벤트 「Hangry 야심 Session!!」 진행 예고!"
+   "endAt": "1798523940",
+   "id": "100101",
+   "lastUpdatedAt": "1797584013",
+   "pickupBannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261218_174309_6b24f21d30b4a_24d6270f474081d5877ea7814841f640f8e1c80709bcd57ffa4f352ba7276029.png",
+   "pickupEndAt": "1798523940",
+   "pickupStartAt": "1797660000",
+   "startAt": "1797660000",
+   "title": "이벤트 「Hangry 야심 Session!!」 진행!"
   },
   {
-   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261218_163504_6b24e228430bb_450ed2a2bd364f9c6c83db10cabd9f589fad8e1f69d37f1fbe790e3e4fd15108.png",
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261218_173829_6b24f1058abb7_2678365518a1bd4d22f13fb382c5f1e4f0f994c19232fd7d0e1ff780a1481486.png",
    "category": "GACHA",
-   "endAt": "1797659940",
-   "id": "100098",
-   "lastUpdatedAt": "1797580836",
-   "startAt": "1797584400",
-   "title": "「한계를 돌파하는 AMBITIOUS ROCK 뽑기」 진행 예고!"
+   "endAt": "1798523940",
+   "id": "100100",
+   "lastUpdatedAt": "1797584010",
+   "pickupBannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261218_173830_6b24f10669bd8_f8c145c9646e41eff738db24749a0b7daae0b5bd87a6401063f8f9cfaa2ec5be.png",
+   "pickupEndAt": "1798523940",
+   "pickupStartAt": "1797660000",
+   "startAt": "1797660000",
+   "title": "「한계를 돌파하는 AMBITIOUS ROCK 뽑기」 진행!"
   },
   {
    "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261209_131642_6b18d62a9f683_6a4d8381cabb2046406ffc801e56d76506d80e7ff4ce397cfe8903c4715678bd.png",
@@ -38,30 +44,6 @@
    "lastUpdatedAt": "1796885589",
    "startAt": "1797044400",
    "title": "일가 Dumb Rock! 1st GIG 「ピース＆グルーヴ」 개최 기념 캠페인 진행!"
-  },
-  {
-   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261209_140731_6b18e2132dac4_31f1637db9e1be3b592ec73813210936d50e639f535c8fc8cf89348608286545.png",
-   "category": "EVENT",
-   "endAt": "1797659940",
-   "id": "100095",
-   "lastUpdatedAt": "1796793315",
-   "pickupBannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261209_140731_6b18e213b67ce_25a01a6718d3348d97a4e2620ac845cb53ee6a6cd1794cae79b0aa1c63d93720.png",
-   "pickupEndAt": "1797659940",
-   "pickupStartAt": "1796792400",
-   "startAt": "1796792400",
-   "title": "이벤트 「성스러운 불빛 아래,길 잃은 아이들은」 개최!"
-  },
-  {
-   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261209_133948_6b18db94db556_1c1300704c4b12188faa9f1ce719067b07f3f9670ea3b86ba984a9732654c6d7.png",
-   "category": "GACHA",
-   "endAt": "1797659940",
-   "id": "100094",
-   "lastUpdatedAt": "1796793311",
-   "pickupBannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261209_133948_6b18db9415bbf_461f7991866a76dbffac6333b51c85c85f3f349ec730a36f380cb6cc14d0c41f.png",
-   "pickupEndAt": "1797659940",
-   "pickupStartAt": "1796792400",
-   "startAt": "1796792400",
-   "title": "「Lumière de Noël 뽑기」 진행!"
   }
  ],
  "externalContents": [
