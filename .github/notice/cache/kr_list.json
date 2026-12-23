@@ -1,6 +1,14 @@
 {
  "announcements": [
   {
+   "category": "CAMPAIGN",
+   "endAt": "1798210799",
+   "id": "100102",
+   "lastUpdatedAt": "1798015798",
+   "startAt": "1798038000",
+   "title": "크리스마스 특별 로그인 보상!"
+  },
+  {
    "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261218_174308_6b24f21c97e37_47d42bf3fe50542fe159d35d0f517afc75cd800e41e9dd55be8a4bc7e7f7256e.png",
    "category": "EVENT",
    "endAt": "1798523940",
@@ -23,18 +31,6 @@
    "pickupStartAt": "1797660000",
    "startAt": "1797660000",
    "title": "「한계를 돌파하는 AMBITIOUS ROCK 뽑기」 진행!"
-  },
-  {
-   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261209_131642_6b18d62a9f683_6a4d8381cabb2046406ffc801e56d76506d80e7ff4ce397cfe8903c4715678bd.png",
-   "category": "OTHER",
-   "endAt": "1798037999",
-   "id": "100093",
-   "lastUpdatedAt": "1797395059",
-   "pickupBannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261209_131636_6b18d6241321a_f4e07cf9e99a7c8f05dda918d3da69f4d8ba8b4b99cf118a5995945f835a691d.png",
-   "pickupEndAt": "1798037999",
-   "pickupStartAt": "1796788800",
-   "startAt": "1796788800",
-   "title": "「뱅드림! 아워 노트」 채팅방 이용 체험 설문조사"
   }
  ],
  "externalContents": [

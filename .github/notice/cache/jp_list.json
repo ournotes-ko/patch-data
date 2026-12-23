@@ -2,6 +2,15 @@
  "announcements": [
   {
    "category": "CAMPAIGN",
+   "endAt": "1798210740",
+   "id": "143",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1798038000",
+   "stylesheetId": "1",
+   "title": "クリスマス スペシャルログインボーナス！"
+  },
+  {
+   "category": "CAMPAIGN",
    "endAt": "1798642740",
    "id": "141",
    "lastUpdatedAt": "-62135596800",
@@ -53,15 +62,6 @@
    "startAt": "1797580500",
    "stylesheetId": "1",
    "title": "「叶有灯」MV追加！"
-  },
-  {
-   "category": "CAMPAIGN",
-   "endAt": "1798037940",
-   "id": "135",
-   "lastUpdatedAt": "1797403620",
-   "startAt": "1797314400",
-   "stylesheetId": "1",
-   "title": "【追記 12/16】オリジナル楽曲「DIVINE」追加予告！"
   },
   {
    "category": "CAMPAIGN",
