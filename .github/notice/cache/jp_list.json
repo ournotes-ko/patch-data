@@ -1,6 +1,15 @@
 {
  "announcements": [
   {
+   "category": "CAMPAIGN",
+   "endAt": "1798642740",
+   "id": "141",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1798005600",
+   "stylesheetId": "1",
+   "title": "カバー楽曲「ずうっといっしょ！」追加予告！"
+  },
+  {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gacha_00037_073e7d2e6730acb1d6566b182efead4898e9209df78b20752db28c578fae5fe4.png",
    "category": "GACHA",
    "endAt": "1798523940",
