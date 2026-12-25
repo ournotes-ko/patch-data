@@ -1,6 +1,15 @@
 {
  "announcements": [
   {
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261223_181927_6b2b921feb620_b7962b356110981e1099fddf21c6536bc2f6fcccfcee3513557dfa5ad53c50be.png",
+   "category": "CAMPAIGN",
+   "endAt": "1798804799",
+   "id": "100103",
+   "lastUpdatedAt": "1798017897",
+   "startAt": "1798167600",
+   "title": "millsage LIVE 001「極夜」 개최 기념 캠페인 진행!"
+  },
+  {
    "category": "CAMPAIGN",
    "endAt": "1798210799",
    "id": "100102",
