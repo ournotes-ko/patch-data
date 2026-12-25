@@ -1,6 +1,15 @@
 {
  "announcements": [
   {
+   "category": "OTHER",
+   "endAt": "1799074740",
+   "id": "167",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1798189200",
+   "stylesheetId": "1",
+   "title": "年末年始のサポート対応および年明けの通信に関するご案内"
+  },
+  {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/banner_seasonpass_00017_c79c89df0470d225b77e3ab9c524159215e8fe68778458be67c8c4a09dadac9d.png",
    "category": "CAMPAIGN",
    "endAt": "1798804740",
