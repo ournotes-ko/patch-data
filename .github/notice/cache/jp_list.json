@@ -21,15 +21,6 @@
   },
   {
    "category": "CAMPAIGN",
-   "endAt": "1798210740",
-   "id": "143",
-   "lastUpdatedAt": "-62135596800",
-   "startAt": "1798038000",
-   "stylesheetId": "1",
-   "title": "クリスマス スペシャルログインボーナス！"
-  },
-  {
-   "category": "CAMPAIGN",
    "endAt": "1798815540",
    "id": "144",
    "lastUpdatedAt": "-62135596800",
@@ -81,24 +72,6 @@
    "startAt": "1797660000",
    "stylesheetId": "1",
    "title": "お客さまアンケート実施のお知らせ"
-  },
-  {
-   "category": "OTHER",
-   "endAt": "1798210740",
-   "id": "142",
-   "lastUpdatedAt": "1797580500",
-   "startAt": "1797580500",
-   "stylesheetId": "1",
-   "title": "「叶有灯」MV追加！"
-  },
-  {
-   "category": "CAMPAIGN",
-   "endAt": "1798210740",
-   "id": "136",
-   "lastUpdatedAt": "-62135596800",
-   "startAt": "1796893200",
-   "stylesheetId": "1",
-   "title": "全世界SNS Xmasプレゼントキャンペーン達成！"
   },
   {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_home_banner_00052_f9b43d212acabb311214dcda9142bd42309b3dd9adf149cf581985ad0b33c415.png",
