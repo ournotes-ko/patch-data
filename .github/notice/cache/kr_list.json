@@ -1,6 +1,24 @@
 {
  "announcements": [
   {
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261225_164721_6b2e1f8980425_afa977b877f5330e52db864faa72464f0318b0639e3ff31ce6902330f0701f4e.png",
+   "category": "CAMPAIGN",
+   "endAt": "1798523940",
+   "id": "100105",
+   "lastUpdatedAt": "1798185224",
+   "startAt": "1798290000",
+   "title": "「New Year 캠페인 Vol.1」 진행 예고!"
+  },
+  {
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261224_211606_6b2d0d068aefc_44238cc2b39d275293f04ca9754b46665ea75cf84386af3f9a9f9deda9fa3224.jpg",
+   "category": "MAINTENANCE",
+   "endAt": "1798441140",
+   "id": "100104",
+   "lastUpdatedAt": "1798114708",
+   "startAt": "1798290000",
+   "title": "Ver.1.4.0 업데이트 및 점검 안내"
+  },
+  {
    "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261223_181927_6b2b921feb620_b7962b356110981e1099fddf21c6536bc2f6fcccfcee3513557dfa5ad53c50be.png",
    "category": "CAMPAIGN",
    "endAt": "1798804799",

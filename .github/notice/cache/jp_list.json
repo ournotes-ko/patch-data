@@ -1,6 +1,26 @@
 {
  "announcements": [
   {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_newyear2027_campaign_283b60a460c09c58933b2f79081d93a8971a8634ebf0153258bc22b3bad9f8a9.png",
+   "category": "CAMPAIGN",
+   "endAt": "1798523940",
+   "id": "148",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1798290000",
+   "stylesheetId": "1",
+   "title": "「New Yearキャンペーン Vol.1」開催予告！"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_update_a3f0de1c467f571860ee9e3b78ee7f9f018bc966fee666591ccd016c8b91eb59.png",
+   "category": "UPDATE",
+   "endAt": "1798441140",
+   "id": "149",
+   "lastUpdatedAt": "1798287000",
+   "startAt": "1798290000",
+   "stylesheetId": "1",
+   "title": "「Ver.1.4.0」アップデート実施のご案内"
+  },
+  {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_maintenance_53e2dc261318f84a367756c93828f4fd6c0fcc166a476cf44b4e6dbf76fa79ea.png",
    "category": "MAINTENANCE",
    "endAt": "1798441140",
