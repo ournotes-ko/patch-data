@@ -1,6 +1,24 @@
 {
  "announcements": [
   {
+   "category": "EVENT",
+   "endAt": "1798523940",
+   "id": "150",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1798437600",
+   "stylesheetId": "1",
+   "title": "「撃奏アリーナ Season 3」開催予告！"
+  },
+  {
+   "category": "CAMPAIGN",
+   "endAt": "1798523940",
+   "id": "151",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1798437600",
+   "stylesheetId": "1",
+   "title": "「シーズンミッションパス Season 3」開催予告！"
+  },
+  {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_newyear2027_campaign_283b60a460c09c58933b2f79081d93a8971a8634ebf0153258bc22b3bad9f8a9.png",
    "category": "CAMPAIGN",
    "endAt": "1798523940",
@@ -152,16 +170,6 @@
    "startAt": "1795932000",
    "stylesheetId": "1",
    "title": "「撃奏アリーナ Season 2」開催！"
-  },
-  {
-   "bannerUrl": "https://static.bang-dream-on.jp/operation/banner_seasonpass_00013_52b3c4fdc9b3da9129214b71edbb32729ba7a8cabb36744cd7dad54dc7e664c0.png",
-   "category": "CAMPAIGN",
-   "endAt": "1798437540",
-   "id": "120",
-   "lastUpdatedAt": "1795784280",
-   "startAt": "1795932000",
-   "stylesheetId": "1",
-   "title": "「シーズンミッションパス Season 2」開催！"
   },
   {
    "category": "CAMPAIGN",
