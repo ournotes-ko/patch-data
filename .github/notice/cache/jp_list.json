@@ -1,6 +1,65 @@
 {
  "announcements": [
   {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gacha_00041_44aa1d955b2a04538c6056deeed76de738eb4b5a46c62786090a50a5c81838de.png",
+   "category": "GACHA",
+   "endAt": "1798523940",
+   "id": "152",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1798452000",
+   "stylesheetId": "1",
+   "title": "「ミラスタフェス 27 Winter ガチャ」開催予告！"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_event_00010_e8e1ccde7d8d982e4ab65bdfa532e0d12ae4d8a8bcae40424f304f585f55a319.png",
+   "category": "EVENT",
+   "endAt": "1798523940",
+   "id": "153",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1798452000",
+   "stylesheetId": "1",
+   "title": "イベント「初茜さす、めいめいの祈りと白息」開催予告！"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_update_a3f0de1c467f571860ee9e3b78ee7f9f018bc966fee666591ccd016c8b91eb59.png",
+   "category": "UPDATE",
+   "endAt": "1798988340",
+   "id": "154",
+   "lastUpdatedAt": "1798449960",
+   "startAt": "1798452000",
+   "stylesheetId": "1",
+   "title": "「Ver.1.4.0」アップデート公開のご案内"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_maintenance_53e2dc261318f84a367756c93828f4fd6c0fcc166a476cf44b4e6dbf76fa79ea.png",
+   "category": "MAINTENANCE",
+   "endAt": "1799074740",
+   "id": "155",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1798452000",
+   "stylesheetId": "1",
+   "title": "メンテナンス終了のご案内"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_enquete_a0a51e2843b86afd13d823b4c9332d265f6f9f800a1e77e1435f87ebce12abfd.png",
+   "category": "OTHER",
+   "endAt": "1801148340",
+   "id": "146",
+   "lastUpdatedAt": "1798446120",
+   "startAt": "1797660000",
+   "stylesheetId": "1",
+   "title": "【追記 12/28】お客さまアンケート実施のお知らせ"
+  },
+  {
+   "category": "BUG",
+   "endAt": "1822316400",
+   "id": "4",
+   "lastUpdatedAt": "1798446240",
+   "startAt": "1790686800",
+   "stylesheetId": "1",
+   "title": "【追記 12/28】現在確認している不具合"
+  },
+  {
    "category": "EVENT",
    "endAt": "1798523940",
    "id": "150",
@@ -27,26 +86,6 @@
    "startAt": "1798290000",
    "stylesheetId": "1",
    "title": "「New Yearキャンペーン Vol.1」開催予告！"
-  },
-  {
-   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_update_a3f0de1c467f571860ee9e3b78ee7f9f018bc966fee666591ccd016c8b91eb59.png",
-   "category": "UPDATE",
-   "endAt": "1798441140",
-   "id": "149",
-   "lastUpdatedAt": "1798287000",
-   "startAt": "1798290000",
-   "stylesheetId": "1",
-   "title": "「Ver.1.4.0」アップデート実施のご案内"
-  },
-  {
-   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_maintenance_53e2dc261318f84a367756c93828f4fd6c0fcc166a476cf44b4e6dbf76fa79ea.png",
-   "category": "MAINTENANCE",
-   "endAt": "1798441140",
-   "id": "147",
-   "lastUpdatedAt": "-62135596800",
-   "startAt": "1798264800",
-   "stylesheetId": "1",
-   "title": "「Ver.1.4.0」アップデートに伴うメンテナンス実施のご案内"
   },
   {
    "category": "OTHER",
@@ -112,16 +151,6 @@
    "title": "イベント「Hangry 野心 Session!!」開催！"
   },
   {
-   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_enquete_a0a51e2843b86afd13d823b4c9332d265f6f9f800a1e77e1435f87ebce12abfd.png",
-   "category": "OTHER",
-   "endAt": "1801148340",
-   "id": "146",
-   "lastUpdatedAt": "-62135596800",
-   "startAt": "1797660000",
-   "stylesheetId": "1",
-   "title": "お客さまアンケート実施のお知らせ"
-  },
-  {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_home_banner_00052_f9b43d212acabb311214dcda9142bd42309b3dd9adf149cf581985ad0b33c415.png",
    "category": "CAMPAIGN",
    "endAt": "1798484340",
@@ -130,15 +159,6 @@
    "startAt": "1796803200",
    "stylesheetId": "1",
    "title": "「期間限定SSR確定ガチャチケット」付きなどのお得なクリスマスパック販売！"
-  },
-  {
-   "category": "BUG",
-   "endAt": "1822316400",
-   "id": "4",
-   "lastUpdatedAt": "1796802360",
-   "startAt": "1790686800",
-   "stylesheetId": "1",
-   "title": "【追記 12/09】現在確認している不具合"
   },
   {
    "category": "OTHER",

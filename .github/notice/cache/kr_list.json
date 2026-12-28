@@ -1,6 +1,32 @@
 {
  "announcements": [
   {
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261228_201207_6b32440798d08_a76f6ed1ede0ed719f97f6b56e7659ed06ca7e3bc590fac931fc1065bb7401b1.png",
+   "category": "EVENT",
+   "endAt": "1798523940",
+   "id": "200005",
+   "lastUpdatedAt": "1798456568",
+   "startAt": "1798452000",
+   "title": "이벤트 「첫 노을 아래, 저마다의 기도와 입김」 개최 예고!"
+  },
+  {
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261228_201206_6b324406d7db3_42a44718560ed5086a0786b41356bf661145f5fbdf59ece9979f51e3b94cf24d.png",
+   "category": "GACHA",
+   "endAt": "1798523940",
+   "id": "200004",
+   "lastUpdatedAt": "1798456566",
+   "startAt": "1798452000",
+   "title": "「미라클 스타 페스 27 Winter 뽑기」 오픈 예고!"
+  },
+  {
+   "category": "EVENT",
+   "endAt": "1798523940",
+   "id": "200003",
+   "lastUpdatedAt": "1798456563",
+   "startAt": "1798452000",
+   "title": "「격주 아레나 Season 3」 및 「시즌 미션 패스 Season 3」 개최 예고!"
+  },
+  {
    "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261225_164721_6b2e1f8980425_afa977b877f5330e52db864faa72464f0318b0639e3ff31ce6902330f0701f4e.png",
    "category": "CAMPAIGN",
    "endAt": "1798523940",
@@ -12,9 +38,9 @@
   {
    "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261224_211606_6b2d0d068aefc_44238cc2b39d275293f04ca9754b46665ea75cf84386af3f9a9f9deda9fa3224.jpg",
    "category": "MAINTENANCE",
-   "endAt": "1798441140",
+   "endAt": "1798527540",
    "id": "100104",
-   "lastUpdatedAt": "1798114708",
+   "lastUpdatedAt": "1798454033",
    "startAt": "1798290000",
    "title": "Ver.1.4.0 업데이트 및 점검 안내"
   },
