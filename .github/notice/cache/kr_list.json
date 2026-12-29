@@ -1,48 +1,49 @@
 {
  "announcements": [
   {
-   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261228_201207_6b32440798d08_a76f6ed1ede0ed719f97f6b56e7659ed06ca7e3bc590fac931fc1065bb7401b1.png",
-   "category": "EVENT",
-   "endAt": "1798523940",
-   "id": "200005",
-   "lastUpdatedAt": "1798456568",
-   "startAt": "1798452000",
-   "title": "이벤트 「첫 노을 아래, 저마다의 기도와 입김」 개최 예고!"
-  },
-  {
-   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261228_201206_6b324406d7db3_42a44718560ed5086a0786b41356bf661145f5fbdf59ece9979f51e3b94cf24d.png",
-   "category": "GACHA",
-   "endAt": "1798523940",
-   "id": "200004",
-   "lastUpdatedAt": "1798456566",
-   "startAt": "1798452000",
-   "title": "「미라클 스타 페스 27 Winter 뽑기」 오픈 예고!"
-  },
-  {
-   "category": "EVENT",
-   "endAt": "1798523940",
-   "id": "200003",
-   "lastUpdatedAt": "1798456563",
-   "startAt": "1798452000",
-   "title": "「격주 아레나 Season 3」 및 「시즌 미션 패스 Season 3」 개최 예고!"
-  },
-  {
-   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261225_164721_6b2e1f8980425_afa977b877f5330e52db864faa72464f0318b0639e3ff31ce6902330f0701f4e.png",
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261229_132008_6b3334f8bc603_570e4b5f6c027e521d47b101c95c891807ab5a702fe27b22576b15c23a785e09.png",
    "category": "CAMPAIGN",
-   "endAt": "1798523940",
-   "id": "100105",
-   "lastUpdatedAt": "1798185224",
-   "startAt": "1798290000",
-   "title": "「New Year 캠페인 Vol.1」 진행 예고!"
+   "endAt": "1799301540",
+   "id": "200009",
+   "lastUpdatedAt": "1798518546",
+   "startAt": "1798524000",
+   "title": "「New Year 캠페인 Vol.1」 진행!"
   },
   {
-   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261224_211606_6b2d0d068aefc_44238cc2b39d275293f04ca9754b46665ea75cf84386af3f9a9f9deda9fa3224.jpg",
-   "category": "MAINTENANCE",
-   "endAt": "1798527540",
-   "id": "100104",
-   "lastUpdatedAt": "1798454033",
-   "startAt": "1798290000",
-   "title": "Ver.1.4.0 업데이트 및 점검 안내"
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261229_123302_6b3329eec899d_5b0516bc8150cd2a83c24e11f02998f36b836337e2f14be853d3e2337007ed56.png",
+   "category": "GACHA",
+   "endAt": "1798869540",
+   "id": "200008",
+   "lastUpdatedAt": "1798518543",
+   "pickupBannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261229_123303_6b3329ef48996_0f8ae1c9782bca225e07b35a9009d30e20c3da5b7bcccf8a8737be6b73d50a91.png",
+   "pickupEndAt": "1798869540",
+   "pickupStartAt": "1798524000",
+   "startAt": "1798524000",
+   "title": "「미라클 스타 페스 27 Winter 뽑기」 오픈!"
+  },
+  {
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261229_121713_6b33263958011_c875551fa82a33ca563afde014ff4eacc6c701683be6a2a54fd4d96bcdd29ead.png",
+   "category": "EVENT",
+   "endAt": "1799387940",
+   "id": "200007",
+   "lastUpdatedAt": "1798518540",
+   "pickupBannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261229_121713_6b332639bf6b2_2f07d4cddb870157df98703253036dc4d92d8b7ef90829212a96a089cef60475.png",
+   "pickupEndAt": "1799387940",
+   "pickupStartAt": "1798524000",
+   "startAt": "1798524000",
+   "title": "이벤트 「첫 노을 아래, 저마다의 기도와 입김」 개최!"
+  },
+  {
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261228_213325_6b32571586f87_afb8fcd0bc789ea450a1bff7093b8d227397b3d148ef605c26c4c5418cc49e4b.png",
+   "category": "EVENT",
+   "endAt": "1801115940",
+   "id": "200006",
+   "lastUpdatedAt": "1798518538",
+   "pickupBannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261228_213325_6b32571504d4a_f6c160c6e7116a14c378313568533cb9fa1a3a631416b46d4165c4f830d7d6a5.png",
+   "pickupEndAt": "1801115940",
+   "pickupStartAt": "1798524000",
+   "startAt": "1798524000",
+   "title": "「격주 아레나 Season 3」 및 「시즌 미션 패스 Season 3」 개최!"
   },
   {
    "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261223_181927_6b2b921feb620_b7962b356110981e1099fddf21c6536bc2f6fcccfcee3513557dfa5ad53c50be.png",
@@ -52,30 +53,6 @@
    "lastUpdatedAt": "1798017897",
    "startAt": "1798167600",
    "title": "millsage LIVE 001「極夜」 개최 기념 캠페인 진행!"
-  },
-  {
-   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261218_174308_6b24f21c97e37_47d42bf3fe50542fe159d35d0f517afc75cd800e41e9dd55be8a4bc7e7f7256e.png",
-   "category": "EVENT",
-   "endAt": "1798523940",
-   "id": "100101",
-   "lastUpdatedAt": "1797584013",
-   "pickupBannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261218_174309_6b24f21d30b4a_24d6270f474081d5877ea7814841f640f8e1c80709bcd57ffa4f352ba7276029.png",
-   "pickupEndAt": "1798523940",
-   "pickupStartAt": "1797660000",
-   "startAt": "1797660000",
-   "title": "이벤트 「Hangry 야심 Session!!」 진행!"
-  },
-  {
-   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261218_173829_6b24f1058abb7_2678365518a1bd4d22f13fb382c5f1e4f0f994c19232fd7d0e1ff780a1481486.png",
-   "category": "GACHA",
-   "endAt": "1798523940",
-   "id": "100100",
-   "lastUpdatedAt": "1797584010",
-   "pickupBannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261218_173830_6b24f10669bd8_f8c145c9646e41eff738db24749a0b7daae0b5bd87a6401063f8f9cfaa2ec5be.png",
-   "pickupEndAt": "1798523940",
-   "pickupStartAt": "1797660000",
-   "startAt": "1797660000",
-   "title": "「한계를 돌파하는 AMBITIOUS ROCK 뽑기」 진행!"
   }
  ],
  "externalContents": [

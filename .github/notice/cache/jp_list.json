@@ -1,24 +1,82 @@
 {
  "announcements": [
   {
-   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gacha_00041_44aa1d955b2a04538c6056deeed76de738eb4b5a46c62786090a50a5c81838de.png",
-   "category": "GACHA",
-   "endAt": "1798523940",
-   "id": "152",
+   "category": "BUG",
+   "endAt": "1798815600",
+   "id": "168",
    "lastUpdatedAt": "-62135596800",
-   "startAt": "1798452000",
+   "startAt": "1798535400",
    "stylesheetId": "1",
-   "title": "「ミラスタフェス 27 Winter ガチャ」開催予告！"
+   "title": "ミラスタフェス限定SSRメンバーのリーダースキル誤表記について"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gacha_00041_2_ee7e00c3ba7da97e215262ce58d0cabd7a3a03275121083079a78a6e1d628b73.png",
+   "category": "GACHA",
+   "endAt": "1798869540",
+   "id": "156",
+   "lastUpdatedAt": "1798530840",
+   "pickupBannerUrl": "https://static.bang-dream-on.jp/operation/info_l_banner_gacha_00041_1e1ef9e6b00b97537fd64830bc07810e8f34cc1cfae08fad1ed9359f9a5d0641.png",
+   "pickupEndAt": "1798869540",
+   "pickupStartAt": "1798524000",
+   "startAt": "1798524000",
+   "stylesheetId": "1",
+   "title": "【追記 12/29】「ミラスタフェス 27 Winter ガチャ」開催！"
   },
   {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_event_00010_e8e1ccde7d8d982e4ab65bdfa532e0d12ae4d8a8bcae40424f304f585f55a319.png",
    "category": "EVENT",
-   "endAt": "1798523940",
-   "id": "153",
-   "lastUpdatedAt": "-62135596800",
-   "startAt": "1798452000",
+   "endAt": "1799647140",
+   "id": "157",
+   "lastUpdatedAt": "1799301540",
+   "pickupBannerUrl": "https://static.bang-dream-on.jp/operation/info_l_banner_event_00010_5ef709a5dfa12bde0448c4e9edfc9552f7bfa03818f57a9d0bae7ee931327831.png",
+   "pickupEndAt": "1799301540",
+   "pickupStartAt": "1798524000",
+   "startAt": "1798524000",
    "stylesheetId": "1",
-   "title": "イベント「初茜さす、めいめいの祈りと白息」開催予告！"
+   "title": "イベント「初茜さす、めいめいの祈りと白息」開催！"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_newyear2027_campaign_283b60a460c09c58933b2f79081d93a8971a8634ebf0153258bc22b3bad9f8a9.png",
+   "category": "CAMPAIGN",
+   "endAt": "1799301540",
+   "id": "158",
+   "lastUpdatedAt": "1798445400",
+   "startAt": "1798524000",
+   "stylesheetId": "1",
+   "title": "「New Yearキャンペーン Vol.1」開催！"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_home_banner_00059_bda7bdac7ab0a4c25f53996dce847d40c51c2d05c71fbf70a8fccff22327e25d.png",
+   "category": "CAMPAIGN",
+   "endAt": "1799301540",
+   "id": "159",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1798524000",
+   "stylesheetId": "1",
+   "title": "「期間限定SSR確定ガチャチケット」付きなどのお得なパック販売！"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gekisou_00003_763a937e427320d294fedc1dd4145510fda4c0259d22f4e578ad931db12fae95.png",
+   "category": "EVENT",
+   "endAt": "1801202340",
+   "id": "160",
+   "lastUpdatedAt": "1801115940",
+   "pickupBannerUrl": "https://static.bang-dream-on.jp/operation/info_l_banner_gekisou_00003_fc71818fde9d01df92e33eb8227165b7cb37eb002fc67bfcc5418a4e84159be7.png",
+   "pickupEndAt": "1801115940",
+   "pickupStartAt": "1798524000",
+   "startAt": "1798524000",
+   "stylesheetId": "1",
+   "title": "「撃奏アリーナ Season 3」開催！"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/banner_seasonpass_00018_ef38a38e32da7ce8d36bfaabefc288c43a8fb6e78f0cb978ceae356c5e04ca1b.png",
+   "category": "CAMPAIGN",
+   "endAt": "1801115940",
+   "id": "161",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1798524000",
+   "stylesheetId": "1",
+   "title": "「シーズンミッションパス Season 3」開催！"
   },
   {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_update_a3f0de1c467f571860ee9e3b78ee7f9f018bc966fee666591ccd016c8b91eb59.png",
@@ -60,34 +118,6 @@
    "title": "【追記 12/28】現在確認している不具合"
   },
   {
-   "category": "EVENT",
-   "endAt": "1798523940",
-   "id": "150",
-   "lastUpdatedAt": "-62135596800",
-   "startAt": "1798437600",
-   "stylesheetId": "1",
-   "title": "「撃奏アリーナ Season 3」開催予告！"
-  },
-  {
-   "category": "CAMPAIGN",
-   "endAt": "1798523940",
-   "id": "151",
-   "lastUpdatedAt": "-62135596800",
-   "startAt": "1798437600",
-   "stylesheetId": "1",
-   "title": "「シーズンミッションパス Season 3」開催予告！"
-  },
-  {
-   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_newyear2027_campaign_283b60a460c09c58933b2f79081d93a8971a8634ebf0153258bc22b3bad9f8a9.png",
-   "category": "CAMPAIGN",
-   "endAt": "1798523940",
-   "id": "148",
-   "lastUpdatedAt": "-62135596800",
-   "startAt": "1798290000",
-   "stylesheetId": "1",
-   "title": "「New Yearキャンペーン Vol.1」開催予告！"
-  },
-  {
    "category": "OTHER",
    "endAt": "1799074740",
    "id": "167",
@@ -125,19 +155,6 @@
    "title": "カバー楽曲「ずうっといっしょ！」追加予告！"
   },
   {
-   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gacha_00037_073e7d2e6730acb1d6566b182efead4898e9209df78b20752db28c578fae5fe4.png",
-   "category": "GACHA",
-   "endAt": "1798523940",
-   "id": "139",
-   "lastUpdatedAt": "1798523940",
-   "pickupBannerUrl": "https://static.bang-dream-on.jp/operation/info_l_banner_gacha_00037_57ee76e0c5dd1935bd08c8d4ed478a87c13a9a007e6b2ca14231c68dc15d812c.png",
-   "pickupEndAt": "1798523940",
-   "pickupStartAt": "1797660000",
-   "startAt": "1797660000",
-   "stylesheetId": "1",
-   "title": "「限界を穿つAMBITIOUS ROCKガチャ」開催！"
-  },
-  {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_event_00009_1eb06d549519097209ed258dcd81a6f0c5eedf203f3aaa9e4b8542416aafc115.png",
    "category": "EVENT",
    "endAt": "1798783140",
@@ -152,34 +169,12 @@
   },
   {
    "category": "OTHER",
-   "endAt": "1798523940",
-   "id": "124",
-   "lastUpdatedAt": "-62135596800",
-   "startAt": "1796720400",
-   "stylesheetId": "1",
-   "title": "機能「ガチャ」改修について"
-  },
-  {
-   "category": "OTHER",
    "endAt": "1798729140",
    "id": "122",
    "lastUpdatedAt": "-62135596800",
    "startAt": "1796123700",
    "stylesheetId": "1",
    "title": "【重要】不正行為に対する措置について"
-  },
-  {
-   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gekisou_00002_196dab9eb80cdd4222c6e57ed075ab439c327f6bdc419286e79918adc3b60a5f.png",
-   "category": "EVENT",
-   "endAt": "1798523940",
-   "id": "119",
-   "lastUpdatedAt": "1798437540",
-   "pickupBannerUrl": "https://static.bang-dream-on.jp/operation/info_l_banner_gekisou_00002_596cb70274fe4410be6de28834dd15714b3411444edb231be50e46a7ecb4c711.png",
-   "pickupEndAt": "1798437540",
-   "pickupStartAt": "1795932000",
-   "startAt": "1795932000",
-   "stylesheetId": "1",
-   "title": "「撃奏アリーナ Season 2」開催！"
   },
   {
    "category": "CAMPAIGN",
