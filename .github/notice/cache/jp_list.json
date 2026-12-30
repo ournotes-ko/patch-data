@@ -146,15 +146,6 @@
    "title": "『millsage LIVE 001「極夜」』シリアルコード特典のご案内"
   },
   {
-   "category": "CAMPAIGN",
-   "endAt": "1798642740",
-   "id": "141",
-   "lastUpdatedAt": "-62135596800",
-   "startAt": "1798005600",
-   "stylesheetId": "1",
-   "title": "カバー楽曲「ずうっといっしょ！」追加予告！"
-  },
-  {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_event_00009_1eb06d549519097209ed258dcd81a6f0c5eedf203f3aaa9e4b8542416aafc115.png",
    "category": "EVENT",
    "endAt": "1798783140",
@@ -197,15 +188,6 @@
    "startAt": "1793340000",
    "stylesheetId": "1",
    "title": "特別カバー楽曲「Abracadabra」追加記念キャンペーン開催！"
-  },
-  {
-   "category": "BUG",
-   "endAt": "1798642800",
-   "id": "86",
-   "lastUpdatedAt": "1793339760",
-   "startAt": "1793112600",
-   "stylesheetId": "1",
-   "title": "【追記 10/30】「Ver.1.1.0」で発生している不具合について"
   },
   {
    "category": "OTHER",
