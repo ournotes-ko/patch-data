@@ -2,12 +2,12 @@
  "announcements": [
   {
    "category": "BUG",
-   "endAt": "1798729140",
-   "id": "168",
-   "lastUpdatedAt": "1798541040",
-   "startAt": "1798535400",
+   "endAt": "1799333940",
+   "id": "169",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1798699500",
    "stylesheetId": "1",
-   "title": "【追記 12/29】ミラスタフェス限定SSRメンバーのリーダースキル誤表記について"
+   "title": "カバー楽曲「美しい鰭」難易度EASYについて"
   },
   {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gacha_00041_2_ee7e00c3ba7da97e215262ce58d0cabd7a3a03275121083079a78a6e1d628b73.png",
@@ -77,6 +77,15 @@
    "startAt": "1798524000",
    "stylesheetId": "1",
    "title": "「シーズンミッションパス Season 3」開催！"
+  },
+  {
+   "category": "BUG",
+   "endAt": "1798729140",
+   "id": "168",
+   "lastUpdatedAt": "1798699500",
+   "startAt": "1798535400",
+   "stylesheetId": "1",
+   "title": "【追記 12/29】ミラスタフェス限定SSRメンバーのリーダースキル誤表記について"
   },
   {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_update_a3f0de1c467f571860ee9e3b78ee7f9f018bc966fee666591ccd016c8b91eb59.png",
