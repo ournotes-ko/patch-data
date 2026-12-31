@@ -1,6 +1,26 @@
 {
  "announcements": [
   {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gacha_00051_cab9d45dba5d9c073e52101d30a011eb049f16d3576a03f865059d121909acfd.png",
+   "category": "GACHA",
+   "endAt": "1798988340",
+   "id": "162",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1798729200",
+   "stylesheetId": "1",
+   "title": "「2027新春 1日1回無料10連ガチャ」開催！"
+  },
+  {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_home_banner_00060_18fa8f16cecc436177d9ed51edbe89511a2989956c7e531dce2c9c9308e85d0a.png",
+   "category": "CAMPAIGN",
+   "endAt": "1799301540",
+   "id": "163",
+   "lastUpdatedAt": "-62135596800",
+   "startAt": "1798729200",
+   "stylesheetId": "1",
+   "title": "2027新春キャンペーン開催！"
+  },
+  {
    "category": "BUG",
    "endAt": "1799333940",
    "id": "169",
@@ -77,15 +97,6 @@
    "startAt": "1798524000",
    "stylesheetId": "1",
    "title": "「シーズンミッションパス Season 3」開催！"
-  },
-  {
-   "category": "BUG",
-   "endAt": "1798729140",
-   "id": "168",
-   "lastUpdatedAt": "1798699500",
-   "startAt": "1798535400",
-   "stylesheetId": "1",
-   "title": "【追記 12/29】ミラスタフェス限定SSRメンバーのリーダースキル誤表記について"
   },
   {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_update_a3f0de1c467f571860ee9e3b78ee7f9f018bc966fee666591ccd016c8b91eb59.png",
@@ -166,15 +177,6 @@
    "startAt": "1797660000",
    "stylesheetId": "1",
    "title": "イベント「Hangry 野心 Session!!」開催！"
-  },
-  {
-   "category": "OTHER",
-   "endAt": "1798729140",
-   "id": "122",
-   "lastUpdatedAt": "-62135596800",
-   "startAt": "1796123700",
-   "stylesheetId": "1",
-   "title": "【重要】不正行為に対する措置について"
   },
   {
    "category": "CAMPAIGN",

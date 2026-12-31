@@ -1,6 +1,33 @@
 {
  "announcements": [
   {
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261231_173347_6b36136bc6575_d93d8ed49c0c2391993c282f1ce17a34e78db9ee019b8893e90e33523fd11614.png",
+   "category": "CAMPAIGN",
+   "endAt": "1799310834",
+   "id": "200014",
+   "lastUpdatedAt": "1798717236",
+   "startAt": "1798706034",
+   "title": "TV 애니메이션 「BanG Dream! MyGO!!!!! // Ave Mujica」 첫 방송 카운트다운 특별 로그인 보상!"
+  },
+  {
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261231_164852_6b3608e4b12e2_d7b84701129adee47faf63550eea6f3e1e3d0b37b1519121d1788c7c6d9fdc33.png",
+   "category": "CAMPAIGN",
+   "endAt": "1798988340",
+   "id": "200011",
+   "lastUpdatedAt": "1798717228",
+   "startAt": "1798729200",
+   "title": "「2027 새해 1일 1회 무료 10연 뽑기」 개최!"
+  },
+  {
+   "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261231_162615_6b3603979f3bc_ec5a18c07352081756b44de6edaf637583a4b4ffd64d2047e11e7d10fa262c59.png",
+   "category": "CAMPAIGN",
+   "endAt": "1799387940",
+   "id": "200010",
+   "lastUpdatedAt": "1798717226",
+   "startAt": "1798729200",
+   "title": "「2027 새해 캠페인」 개최!"
+  },
+  {
    "bannerUrl": "https://l14-prod-sg-patch-sirius.bilibiligame.net/prod/kr_461b4e9a7c2385f0e2d966a1b73c8f52/operation/announcement/20261229_132008_6b3334f8bc603_570e4b5f6c027e521d47b101c95c891807ab5a702fe27b22576b15c23a785e09.png",
    "category": "CAMPAIGN",
    "endAt": "1799301540",
