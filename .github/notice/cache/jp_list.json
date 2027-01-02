@@ -1,6 +1,19 @@
 {
  "announcements": [
   {
+   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gacha_00042_51209447aaef9128a34e30c612d71ab5ee6f35d2c1b1df724ce8de7adda29ee5.png",
+   "category": "GACHA",
+   "endAt": "1799387940",
+   "id": "165",
+   "lastUpdatedAt": "1799387940",
+   "pickupBannerUrl": "https://static.bang-dream-on.jp/operation/info_l_banner_gacha_00042_5b30445a6981cd4f5a4a5bdceeabd5de6f70397fb57b96fdbd22e2cdb4dfc244.png",
+   "pickupEndAt": "1799387940",
+   "pickupStartAt": "1798869600",
+   "startAt": "1798869600",
+   "stylesheetId": "1",
+   "title": "「百花咲く新春の宴ガチャ」開催！"
+  },
+  {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gacha_00051_cab9d45dba5d9c073e52101d30a011eb049f16d3576a03f865059d121909acfd.png",
    "category": "GACHA",
    "endAt": "1798988340",
@@ -28,19 +41,6 @@
    "startAt": "1798699500",
    "stylesheetId": "1",
    "title": "カバー楽曲「美しい鰭」難易度EASYについて"
-  },
-  {
-   "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_gacha_00041_2_ee7e00c3ba7da97e215262ce58d0cabd7a3a03275121083079a78a6e1d628b73.png",
-   "category": "GACHA",
-   "endAt": "1798869540",
-   "id": "156",
-   "lastUpdatedAt": "1798530840",
-   "pickupBannerUrl": "https://static.bang-dream-on.jp/operation/info_l_banner_gacha_00041_1e1ef9e6b00b97537fd64830bc07810e8f34cc1cfae08fad1ed9359f9a5d0641.png",
-   "pickupEndAt": "1798869540",
-   "pickupStartAt": "1798524000",
-   "startAt": "1798524000",
-   "stylesheetId": "1",
-   "title": "【追記 12/29】「ミラスタフェス 27 Winter ガチャ」開催！"
   },
   {
    "bannerUrl": "https://static.bang-dream-on.jp/operation/info_s_banner_event_00010_e8e1ccde7d8d982e4ab65bdfa532e0d12ae4d8a8bcae40424f304f585f55a319.png",
